@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    color: white;
+}
+
+.center {
+    text-align: center;
+    margin-top: 100px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    background: #ff4081;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
